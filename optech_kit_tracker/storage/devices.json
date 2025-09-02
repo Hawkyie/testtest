@@ -1,0 +1,157 @@
+[
+  {
+    "id": "hb_jqcpoy",
+    "device_name": "BE300A (A10002234)",
+    "device_type": "beacon",
+    "model": "BE300A",
+    "serial_number": "A10002234",
+    "kit_id": "TOUCHDOWN",
+    "notes": "LTE GPS Beacon fitted into truck in Op TOUCHDOWN",
+    "created_at": "2025-09-02",
+    "lat": 44.00907552436259,
+    "lon": 23.00106723578179,
+    "accuracy_m": null,
+    "battery_pct": 77,
+    "tamper_status": "TAMPERED",
+    "connectivity": "ONLINE",
+    "last_seen": "2025-08-21T14:35:04.720Z",
+    "last_image_url": null,
+    "stream_url": null,
+    "event_log": [
+      {
+        "ts": "2025-08-21T14:35:04.720Z",
+        "type": "IMPORT",
+        "payload": {
+          "type": "beacon",
+          "model": "BE300A",
+          "serial": "A10002234",
+          "op": "TOUCHDOWN",
+          "description": "LTE GPS Beacon fitted into truck in Op TOUCHDOWN",
+          "position": {
+            "lat": 44.00907552436259,
+            "lon": 23.00106723578179,
+            "alt": -2.319972230609759,
+            "spd": 1.774858580246665
+          },
+          "timestamp": "2025-08-21T14:35:04.720Z",
+          "mobile": true,
+          "online": true,
+          "tampered": true,
+          "battery": 77,
+          "payload": {
+            "type": ""
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "hb_utcdqu",
+    "device_name": "SNOOPER (0001)",
+    "device_type": "signal_collect",
+    "model": "SNOOPER",
+    "serial_number": "0001",
+    "kit_id": "SNAKE_EATER",
+    "notes": "SIGINT device on Op SNAKE_EATER",
+    "created_at": "2025-09-02",
+    "lat": 33.988271435352175,
+    "lon": 32.20197644260562,
+    "accuracy_m": null,
+    "battery_pct": 33,
+    "tamper_status": "OK",
+    "connectivity": "ONLINE",
+    "last_seen": "2025-08-21T13:47:00.478Z",
+    "last_image_url": null,
+    "stream_url": null,
+    "event_log": [
+      {
+        "ts": "2025-08-21T13:47:00.478Z",
+        "type": "IMPORT",
+        "payload": {
+          "type": "signal_collect",
+          "model": "SNOOPER",
+          "serial": "0001",
+          "op": "SNAKE_EATER",
+          "description": "SIGINT device on Op SNAKE_EATER",
+          "position": {
+            "lat": 33.988271435352175,
+            "lon": 32.20197644260562,
+            "alt": 5.206932974395037,
+            "spd": 0
+          },
+          "timestamp": "2025-08-21T13:47:00.478Z",
+          "mobile": true,
+          "online": true,
+          "tampered": false,
+          "battery": 33,
+          "payload": {
+            "type": "signal_capture",
+            "id": "3YZQHZ2F",
+            "frequency_mhz": "1341.54",
+            "bandwidth_khz": 195,
+            "snr_db": "9.6",
+            "samples": [
+              "0.440",
+              "-0.997",
+              "-0.301",
+              "0.940",
+              "0.806"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "hb_pqhixt",
+    "device_name": "AVENGER (0002)",
+    "device_type": "uav",
+    "model": "AVENGER",
+    "serial_number": "0002",
+    "kit_id": "TOUCHDOWN",
+    "notes": "ISR UAV on Op TOUCHDOWN",
+    "created_at": "2025-09-02",
+    "lat": 44.0473975576113,
+    "lon": 23.0253447831921,
+    "accuracy_m": null,
+    "battery_pct": 13,
+    "tamper_status": "OK",
+    "connectivity": "ONLINE",
+    "last_seen": "2025-08-21T14:37:03.866Z",
+    "last_image_url": null,
+    "stream_url": null,
+    "event_log": [
+      {
+        "ts": "2025-08-21T14:37:03.866Z",
+        "type": "IMPORT",
+        "payload": {
+          "type": "uav",
+          "model": "AVENGER",
+          "serial": "0002",
+          "op": "TOUCHDOWN",
+          "description": "ISR UAV on Op TOUCHDOWN",
+          "position": {
+            "lat": 44.0473975576113,
+            "lon": 23.0253447831921,
+            "alt": 3004.8405717369087,
+            "spd": 30.915454635543544
+          },
+          "timestamp": "2025-08-21T14:37:03.866Z",
+          "mobile": true,
+          "online": true,
+          "tampered": false,
+          "battery": 13,
+          "payload": {
+            "type": "image_fragment",
+            "id": "GKNFE80I",
+            "format": "bmp",
+            "size_kb": 286,
+            "fragment": 6,
+            "total_fragments": 10,
+            "checksum": "f17927ab"
+          }
+        }
+      }
+    ]
+  }
+]
